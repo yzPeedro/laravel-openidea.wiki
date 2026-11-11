@@ -1,6 +1,6 @@
 # The hub
 
-The Laravel OpenIDEA hub is a page with 43 sections that shows your application from the inside: Artisan and Tinker, routes, models, the database, cache keys, config, queues, events, logs, a Live Audit recorder and more. Every table row opens the file it comes from, and every section can live in the bottom tool window or in its own editor tab.
+The Laravel OpenIDEA hub is a page with 47 sections that shows your application from the inside: Artisan and Tinker, routes, models, the database, cache keys, config, queues, events, logs, a Live Audit recorder and more. Every table row opens the file it comes from, and every section can live in the bottom tool window or in its own editor tab.
 
 <p align="center"><img src="images/hub-overview.webp" alt="The hub open in an editor tab on the Overview section, with the sidebar of sections on the left" width="100%"></p>
 <p align="center"><sub>The hub in an editor tab, on its Overview section</sub></p>
@@ -27,7 +27,7 @@ The tool window and the editor tabs run the same page. Each tab is its own copy 
 An editor tab of the hub is a small file in `storage/openidea/hub/`, opened by the plugin's custom editor for the `*.laravel-hub` pattern:
 
 - `hub.laravel-hub` opens the whole hub on Overview.
-- `<section>.laravel-hub` (for example `routes.laravel-hub`, `cache.laravel-hub`) opens that section. There is one file for each of the 43 sections.
+- `<section>.laravel-hub` (for example `routes.laravel-hub`, `cache.laravel-hub`) opens that section. There is one file for each of the 47 sections.
 - `sections` lists the expected files. When it matches, nothing is rewritten.
 
 The files are written by a small PHP script run with the project's runner (php or Docker Compose), because the plugin itself can only read the project. This happens when you focus an editor in a Laravel project, and again (forced) when you use **Open in editor** or **Laravel: Open the Hub in an Editor Tab**. The script creates `storage/openidea/` with a `.gitignore` that ignores everything in it, removes `.laravel-hub` files of sections that no longer exist, and only rewrites a file whose content changed. Each file holds a single line such as `{"section":"routes"}`. The files have the Laravel file icon in the project tree.
@@ -44,12 +44,12 @@ The left column shows **Laravel OpenIDEA** with your app name and Laravel versio
 
 | Group | Sections |
 | --- | --- |
-| Project | [Overview](Hub-Overview), [Ecosystem](Hub-Ecosystem), [AI Agents](Hub-AI-Agents) |
+| Project | [Overview](Hub-Overview), [Ecosystem](Hub-Ecosystem), [Upgrade](Hub-Upgrade), [AI Agents](Hub-AI-Agents) |
 | Develop | [Artisan](Hub-Artisan), [Tinker](Hub-Tinker), [SQL to Laravel](Hub-SQL-to-Laravel) |
 | HTTP | [Routes](Hub-Routes), [Controllers](Hub-Controllers), [Form Requests](Hub-Form-Requests), [API Resources](Hub-API-Resources), [Middleware](Hub-Middleware) |
-| Data | [Models](Hub-Models), [Scopes](Hub-Scopes), [Observers](Hub-Observers), [Casts](Hub-Casts), [Enums](Hub-Enums), [Database](Hub-Database), [Cache](Hub-Cache), [Factories & Seeders](Hub-Factories) |
+| Data | [Models](Hub-Models), [Scopes](Hub-Scopes), [Observers](Hub-Observers), [Casts](Hub-Casts), [Enums](Hub-Enums), [Database](Hub-Database), [Schema diagram](Hub-Schema-Diagram), [Cache](Hub-Cache), [Factories & Seeders](Hub-Factories) |
 | Views | [Views](Hub-Views), [Components](Hub-Components), [Frontend](Hub-Frontend), [Translations](Hub-Translations) |
-| App | [All Classes](Hub-Classes), [Service Providers](Hub-Providers), [Container Bindings](Hub-Bindings), [Validation Rules](Hub-Rules), [Macros](Hub-Macros) |
+| App | [All Classes](Hub-Classes), [Service Providers](Hub-Providers), [Container Bindings](Hub-Bindings), [Validation Rules](Hub-Rules), [Security](Hub-Security), [Unused](Hub-Unused), [Macros](Hub-Macros) |
 | Configure | [Config](Hub-Config), [Environment](Hub-Environment), [Drivers & Connections](Hub-Drivers-and-Connections), [Auth & Policies](Hub-Auth-and-Policies) |
 | Run | [Queues & Workers](Hub-Queues), [Scheduling](Hub-Scheduling), [Events](Hub-Events), [Listeners](Hub-Listeners), [Mail & Notifications](Hub-Mail), [Tests](Hub-Tests) |
 | Observe | [Live Audit](Hub-Live-Audit), [Logs](Hub-Logs), [Profiles](Hub-Profiles), [Debug Calls](Hub-Debug-Calls), [Debug Tools](Hub-Debug-Tools) |

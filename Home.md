@@ -54,8 +54,9 @@ New here? Start with [Installation](Installation), then open the [hub](Hub) and 
 | [Front-end files](Frontend-Files) | Vite entries, Ziggy route names and translation keys in JS, TS, Vue and Svelte |
 | [Pest](Pest) | Datasets and groups |
 | [Go to definition](Go-to-Definition) | Everything Ctrl+click opens |
+| [Related files](Gutter-Related-Files) | The Laravel icon that links a model to its migrations, factory, resources, policy, observers, events and more, a controller method to its routes and tests, and a view to what renders it |
 | [Gutter usages](Gutter-Usages) | The Laravel icon that lists every place a class or scope is used |
-| [Gutter markers](Gutter-Markers) | Route, view and controller icons in the gutter |
+| [Gutter markers](Gutter-Markers) | Route and view icons in the gutter |
 
 ## Inspections and quick fixes
 
@@ -74,6 +75,9 @@ New here? Start with [Installation](Installation), then open the [hub](Hub) and 
 | [`.env` keys](Inspection-Env-Keys) | Keys missing between `.env` and `.env.example` |
 | [Unknown middleware and abilities](Inspection-Unknown-Middleware) | Middleware aliases and abilities nobody defines |
 | [Unknown OpenAPI refs](Inspection-Unknown-OpenAPI-Refs) | swagger-php `$ref`s to missing components |
+| [Security](Inspection-Security) | Every input field mass assigned, variables in raw SQL, request data printed unescaped |
+| [Missing translations](Inspection-Missing-Translations) | Keys some locales have and others don't |
+| [Upgrade](Inspection-Upgrade) | Code that breaks on the next major Laravel version |
 
 ## Refactorings and actions
 
@@ -82,6 +86,8 @@ New here? Start with [Installation](Installation), then open the [hub](Hub) and 
 | [Rename route](Rename-Route) | Updates every usage after you change a route's name |
 | [Rename translation](Rename-Translation) | Updates every usage and the other locales after you change a key |
 | [Extract Form Request](Extract-Form-Request) | Turns `$request->validate([…])` into a Form Request class |
+| [Generate test](Generate-Test) | Writes a Pest or PHPUnit feature test for a route, from a controller method or the hub |
+| [Send request](Send-Request) | Calls a route inside the app from the hub, with rollback, act as user and Copy as cURL |
 | [Copy Query as MySQL](Copy-Query-as-MySQL) | Copies the SQL an Eloquent chain runs |
 | [Run Selection in Tinker](Run-Selection-in-Tinker) | Runs the selected PHP in an `artisan tinker` terminal |
 | [Generate model PHPDoc](Generate-Model-PHPDoc) | Writes `@property` tags from migrations, casts and relations |
@@ -99,11 +105,12 @@ New here? Start with [Installation](Installation), then open the [hub](Hub) and 
 | [The hub](Hub) | Opening it, the tool window, editor tabs, search, filters, sorting and paging |
 | [Overview](Hub-Overview) | Your app at a glance and the quick actions |
 | [Ecosystem](Hub-Ecosystem) | Starter kit, first-party and popular packages |
+| [Upgrade](Hub-Upgrade) | What breaks on each later Laravel version, from the upgrade guides |
 | [AI Agents](Hub-AI-Agents) | The MCP server, access levels and Laravel Boost |
 | [Artisan](Hub-Artisan) | Every command as a form, run in the terminal or captured |
 | [Tinker](Hub-Tinker) | PHP in tabs with Tinker-style output |
 | [SQL to Laravel](Hub-SQL-to-Laravel) | SQL to Eloquent or the query builder, and Laravel back to MySQL |
-| [Routes](Hub-Routes) | Every route with method, URI, name, action and tests |
+| [Routes](Hub-Routes) | Every route with method, URI, name, action and tests, a request panel and a test generator |
 | [Controllers](Hub-Controllers) | Controllers and their actions |
 | [Form Requests](Hub-Form-Requests) | Requests and their validated fields |
 | [API Resources](Hub-API-Resources) | JSON resources and collections |
@@ -113,7 +120,8 @@ New here? Start with [Installation](Installation), then open the [hub](Hub) and 
 | [Observers](Hub-Observers) | Observers, their models and hooks |
 | [Casts](Hub-Casts) | Custom casts |
 | [Enums](Hub-Enums) | Enums and their cases |
-| [Database](Hub-Database) | Tables and columns from your migrations |
+| [Database](Hub-Database) | Tables, columns, indexes and foreign keys from your migrations, compared with the live database, and the rows of a table |
+| [Schema diagram](Hub-Schema-Diagram) | Tables, keys and how they connect |
 | [Cache](Hub-Cache) | Keys and values of every store |
 | [Factories & Seeders](Hub-Factories) | Factories and seeders |
 | [Views](Hub-Views) | Blade views by name |
@@ -124,6 +132,8 @@ New here? Start with [Installation](Installation), then open the [hub](Hub) and 
 | [Service Providers](Hub-Providers) | Providers and what they bind |
 | [Container Bindings](Hub-Bindings) | `bind`, `singleton`, `scoped` and `instance` |
 | [Validation Rules](Hub-Rules) | Custom rules |
+| [Security](Hub-Security) | Mass assignment, raw SQL, unescaped output, CSRF exceptions and write routes without auth |
+| [Unused](Hub-Unused) | Routes, views, translations, config keys, events and jobs nothing uses |
 | [Macros](Hub-Macros) | Macros and mixins |
 | [Config](Hub-Config) | Every config key and its value |
 | [Environment](Hub-Environment) | `.env` and `.env.example` |
