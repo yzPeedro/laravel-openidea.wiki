@@ -54,6 +54,8 @@ New here? Start with [Installation](Installation), then open the [hub](Hub) and 
 | [Front-end files](Frontend-Files) | Vite entries, Ziggy route names and translation keys in JS, TS, Vue and Svelte |
 | [Pest](Pest) | Datasets and groups |
 | [Go to definition](Go-to-Definition) | Everything Ctrl+click opens |
+| [Hover](Hover) | The route's URI and controller, the config value, the translation in each locale, and where each is defined |
+| [Find Usages and Rename](Find-Usages) | Every definition and usage of a route name, config key or translation key, renamed together |
 | [Related files](Gutter-Related-Files) | The Laravel icon that links a model to its migrations, factory, resources, policy, observers, events and more, a controller method to its routes and tests, and a view to what renders it |
 | [Gutter usages](Gutter-Usages) | The Laravel icon that lists every place a class or scope is used |
 | [Gutter markers](Gutter-Markers) | Route and view icons in the gutter |

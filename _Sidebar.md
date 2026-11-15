@@ -42,6 +42,8 @@
 - [Front-end files](Frontend-Files)
 - [Pest](Pest)
 - [Go to definition](Go-to-Definition)
+- [Hover](Hover)
+- [Find Usages and Rename](Find-Usages)
 - [Related files](Gutter-Related-Files)
 - [Gutter usages](Gutter-Usages)
 - [Gutter markers](Gutter-Markers)
